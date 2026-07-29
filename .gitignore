@@ -1,0 +1,26 @@
+# 临时文件
+*.tmp
+*.bak
+*.log
+*~
+
+# Windows / macOS 系统文件
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# 编辑器 / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 用户本地 session/状态（绝对不能进仓库）
+.iFlyNoteSync/
+session.json
+state.json
+
+# PowerShell 调试产物
+*.psc1
+*.psd1
+*.psm1
